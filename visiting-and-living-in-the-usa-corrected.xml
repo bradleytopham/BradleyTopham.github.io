@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Visiting and Living in the USA</title>
+    <link>https://muse.ai/podcasts/feed/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37</link>
+    <language>en-GB</language>
+    <description>Visiting and living in the USA, moving there and starting a business. A beginner-level guide, starting from scratch, with James and Alex.</description>
+    <author>Bradley Topham</author>
+    <itunes:author>Bradley Topham</itunes:author>
+    <itunes:summary>Visiting and living in the USA, moving there and starting a business. A beginner-level guide, starting from scratch, with James and Alex.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Bradley Topham</itunes:name>
+      <itunes:email>bradleyhwtopham@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://muse.ai/files/1091771280688035/1481555490020303/k9p6fcidriksvyqw96359dwu/visiting-and-living-in-the-usa-cover.png" />
+    <image>
+      <url>https://muse.ai/files/1091771280688035/1481555490020303/k9p6fcidriksvyqw96359dwu/visiting-and-living-in-the-usa-cover.png</url>
+      <title>Visiting and Living in the USA</title>
+      <link>https://muse.ai/podcasts/feed/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Business" />
+    <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
+    <item>
+      <title>Trailer: Visiting and Living in the USA</title>
+      <description>James and Alex introduce Visiting and Living in the USA — a beginner-level guide to visiting and living in the USA, moving there and starting a business, starting from scratch.</description>
+      <itunes:summary>James and Alex introduce Visiting and Living in the USA — a beginner-level guide to visiting and living in the USA, moving there and starting a business, starting from scratch.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 00:34:00 GMT</pubDate>
+      <guid isPermaLink="false">b3efa11c-da4c-47ef-95df-c6c4d1a78b46</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37/ep-7d5c18d3-7c59-4ae1-b320-1d6bc08ed445.mp3" length="2078334" type="audio/mpeg" />
+      <itunes:duration>129</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+    <item>
+      <title>Three Doors Into America</title>
+      <description>James and Alex explain the three ways in: visiting on an ESTA, staying longer on a visitor visa, and moving over to run a business on an E-2 visa.</description>
+      <itunes:summary>James and Alex explain the three ways in: visiting on an ESTA, staying longer on a visitor visa, and moving over to run a business on an E-2 visa.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 00:34:11 GMT</pubDate>
+      <guid isPermaLink="false">d076e56b-6431-4799-ac22-a8b134fe17ec</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37/ep-65babf53-3a7b-423b-af84-4d4e0f98ebc2.mp3" length="4466814" type="audio/mpeg" />
+      <itunes:duration>277</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

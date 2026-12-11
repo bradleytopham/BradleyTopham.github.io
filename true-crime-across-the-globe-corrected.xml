@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>True Crime Across the Globe</title>
+    <link>https://muse.ai/podcasts/feed/1091771280688035/0946a72e-ff78-4857-b1ba-d95fd26945c8</link>
+    <language>en-GB</language>
+    <description>True crime from around the world, one real case at a time. Reggie and Mara tell true stories in great detail, with real names and facts, fact-checked.</description>
+    <author>Bradley Topham</author>
+    <itunes:author>Bradley Topham</itunes:author>
+    <itunes:summary>True crime from around the world, one real case at a time. Reggie and Mara tell true stories in great detail, with real names and facts, fact-checked.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Bradley Topham</itunes:name>
+      <itunes:email>bradleyhwtopham@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://muse.ai/files/1091771280688035/1513527167339505/w02d2bloi5h53l2j91pmh690/true-crime-across-the-globe-cover-v2.png" />
+    <image>
+      <url>https://muse.ai/files/1091771280688035/1513527167339505/w02d2bloi5h53l2j91pmh690/true-crime-across-the-globe-cover-v2.png</url>
+      <title>True Crime Across the Globe</title>
+      <link>https://muse.ai/podcasts/feed/1091771280688035/0946a72e-ff78-4857-b1ba-d95fd26945c8</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="True Crime" />
+    <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
+    <item>
+      <title>Trailer: True Crime Across the Globe</title>
+      <description>Reggie and Mara introduce True Crime Across the Globe — true stories from around the world, real names and facts, fact-checked, told in great detail. First episode: the Hinterkaifeck Murders, Germany. Next: JonBenét Ramsey.</description>
+      <itunes:summary>Reggie and Mara introduce True Crime Across the Globe — true stories from around the world, real names and facts, fact-checked, told in great detail.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 00:20:33 GMT</pubDate>
+      <guid isPermaLink="false">6e76952d-6555-49b7-b318-a79a3e4f4e8c</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/03f413f9-154f-40f4-a847-b1970a9fa344/ep-f0fafea8-1390-466c-8bc1-587e8a6e01c5.mp3" length="2118654" type="audio/mpeg" />
+      <itunes:duration>131</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Hinterkaifeck Murders, Germany</title>
+      <description>Reggie and Mara tell the true story of the six murders at Hinterkaifeck farm in Bavaria on 31 March 1922, the warnings before, the killer who stayed, and why it remains unsolved.</description>
+      <itunes:summary>Reggie and Mara tell the true story of the six murders at Hinterkaifeck farm in Bavaria on 31 March 1922, the warnings before, the killer who stayed, and why it remains unsolved.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 00:48:18 GMT</pubDate>
+      <guid isPermaLink="false">73d62832-b47a-4125-97f3-f09406faefed</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-99f5f9a1-1d50-453c-9e6d-f12ea45b2139.mp3" length="13572798" type="audio/mpeg" />
+      <itunes:duration>1694</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
