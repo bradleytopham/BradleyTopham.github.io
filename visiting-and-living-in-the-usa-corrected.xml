@@ -44,5 +44,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Which Businesses Get an E-2 Visa? And Proving Where Your Money Came From</title>
+      <description>James and Alex go deep on the E-2 visa: which kinds of business actually get approved, which ones never do, how much money you really need, and how to prove where every dollar came from.</description>
+      <itunes:summary>James and Alex go deep on the E-2 visa: which kinds of business actually get approved, which ones never do, how much money you really need, and how to prove where every dollar came from.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 07:03:59 GMT</pubDate>
+      <guid isPermaLink="false">42bb9927-7f9d-4ea0-82a1-204af5ca0cc5</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37/ep-adcff594-56a6-4d4b-bd19-d17e1923bfd6.mp3" length="16182366" type="audio/mpeg" />
+      <itunes:duration>1346</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
