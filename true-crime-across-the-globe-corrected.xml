@@ -55,5 +55,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Murder of María del Carmen Martínez, Spain</title>
+      <description>Reggie and Mara tell the true story of María del Carmen Martínez, seventy two, shot beside her car at her family's Alicante dealership on 9 December 2016: the golden share family dispute, the son-in-law tried and acquitted, the verdict form destroyed, six years of appeals to Spain's Constitutional Court, and why, ten years on and with a new Netflix documentary out, her killer is still officially unknown.</description>
+      <itunes:summary>Reggie and Mara tell the true story of María del Carmen Martínez, seventy two, shot beside her car at her family's Alicante dealership on 9 December 2016: the golden share family dispute, the son-in-law tried and acquitted, the verdict form destroyed, six years of appeals to Spain's Constitutional Court, and why, ten years on and with a new Netflix documentary out, her killer is still officially unknown.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 08:00:31 GMT</pubDate>
+      <guid isPermaLink="false">0eedfced-43de-49c3-bc08-29d64da5a984</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-339fd4a7-f29d-49e9-b1ed-1b1850ced491.mp3" length="15418062" type="audio/mpeg" />
+      <itunes:duration>1539</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
