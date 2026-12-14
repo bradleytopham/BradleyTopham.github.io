@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Unexplained Across the Globe</title>
+    <link>https://muse.ai/podcasts/feed/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b</link>
+    <language>en-GB</language>
+    <description>Disappearances, historical mysteries and unexplained events from around the world, one real mystery at a time. Hosts Ellis and Nora tell true stories in full — real names, real facts, fact-checked — and say clearly what is known and what nobody has ever explained. Every episode is at least 20 minutes: the evidence, the theories, and the questions that remain. New episodes every Tuesday and Saturday. First up: the D.B. Cooper disappearance — the man who hijacked a plane in 1971, took two hundred thousand dollars, jumped into the night and was never found. Serious, respectful storytelling. Follow the show and leave a review if you like what you hear — it really helps.</description>
+    <author>Bradley Topham</author>
+    <itunes:author>Bradley Topham</itunes:author>
+    <itunes:summary>Disappearances, historical mysteries and unexplained events from around the world, one real mystery at a time. Hosts Ellis and Nora tell true stories in full — real names, real facts, fact-checked — and say clearly what is known and what nobody has ever explained. Every episode is at least 20 minutes: the evidence, the theories, and the questions that remain. New episodes every Tuesday and Saturday. First up: the D.B. Cooper disappearance — the man who hijacked a plane in 1971, took two hundred thousand dollars, jumped into the night and was never found. Serious, respectful storytelling. Follow the show and leave a review if you like what you hear — it really helps.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Bradley Topham</itunes:name>
+      <itunes:email>bradleyhwtopham@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bradleytopham.github.io/unexplained-across-the-globe-cover.png" />
+    <image>
+      <url>https://bradleytopham.github.io/unexplained-across-the-globe-cover.png</url>
+      <title>Unexplained Across the Globe</title>
+      <link>https://muse.ai/podcasts/feed/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Society &amp; Culture" />
+    <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
+    <item>
+      <title>Trailer: Unexplained Across the Globe</title>
+      <description>Ellis and Nora introduce Unexplained Across the Globe — disappearances, historical mysteries and unexplained events from around the world, real names and facts, fact-checked, told in full. New episodes Tuesdays and Saturdays. First episode: the D.B. Cooper disappearance.</description>
+      <itunes:summary>Ellis and Nora introduce Unexplained Across the Globe — disappearances, historical mysteries and unexplained events from around the world, real names and facts, fact-checked, told in full. New episodes Tuesdays and Saturdays. First episode: the D.B. Cooper disappearance.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 07:38:45 GMT</pubDate>
+      <guid isPermaLink="false">dd0d5906-1fae-47fe-8811-e7affe406cc5</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-91cc4a6f-f7ae-4067-82ae-dec33c20eff0.mp3" length="2308350" type="audio/mpeg" />
+      <itunes:duration>143</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+    <item>
+      <title>The D.B. Cooper Disappearance, USA</title>
+      <description>Ellis and Nora tell the true story of D.B. Cooper: on 24 November 1971 a quiet man calling himself Dan Cooper hijacked Northwest Orient Flight 305, collected two hundred thousand dollars and four parachutes in Seattle, then jumped from the rear stairs into a cold rainy night over Washington. The only money ever found was five thousand eight hundred dollars at Tena Bar in 1980. The FBI suspended its active investigation in 2016. He has never been identified.</description>
+      <itunes:summary>Ellis and Nora tell the true story of D.B. Cooper: on 24 November 1971 a quiet man calling himself Dan Cooper hijacked Northwest Orient Flight 305, collected two hundred thousand dollars and four parachutes in Seattle, then jumped from the rear stairs into a cold rainy night over Washington. The only money ever found was five thousand eight hundred dollars at Tena Bar in 1980. The FBI suspended its active investigation in 2016. He has never been identified.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 07:38:45 GMT</pubDate>
+      <guid isPermaLink="false">24bf5991-5c62-4132-abcf-9424ad944ee1</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-96d250ab-b907-409e-950d-658d282a526b.mp3" length="16601022" type="audio/mpeg" />
+      <itunes:duration>1658</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
