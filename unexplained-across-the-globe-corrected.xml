@@ -44,5 +44,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Men Who Vanished From Alcatraz, USA</title>
+      <description>Ellis and Nora tell the true story of the escape from Alcatraz on 11 June 1962: Frank Morris and brothers John and Clarence Anglin spent six months chipping through their cell walls, left dummy heads in their beds, and launched a raft made from more than fifty raincoats into San Francisco Bay. They were never found. The FBI concluded they most likely drowned, the US Marshals kept the case open, and with a new Discovery special, Breaking Alcatraz: New Evidence, airing on 18 December 2026, the question is being asked again: did they make it?</description>
+      <itunes:summary>Ellis and Nora tell the true story of the escape from Alcatraz on 11 June 1962: Frank Morris and brothers John and Clarence Anglin spent six months chipping through their cell walls, left dummy heads in their beds, and launched a raft made from more than fifty raincoats into San Francisco Bay. They were never found. The FBI concluded they most likely drowned, the US Marshals kept the case open, and with a new Discovery special, Breaking Alcatraz: New Evidence, airing on 18 December 2026, the question is being asked again: did they make it?</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 08:00:44 GMT</pubDate>
+      <guid isPermaLink="false">93df5aad-84fa-42aa-a822-16c81cf8a790</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-e3def9cc-5c63-4f5c-8e7a-9fb5e946f7ec.mp3" length="15151220" type="audio/mpeg" />
+      <itunes:duration>1513</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
