@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Sports Across the Globe UK</title>
+    <link>https://muse.ai/podcasts/feed/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb</link>
+    <language>en-GB</language>
+    <description>Daily British sports news every morning with Tom, Jack and anchor Ellie: Premier League, Championship, Scottish Premiership, Champions League and Europe, cricket, rugby union and league, F1, darts, boxing, tennis and golf. Yesterday's scores with scorers' real names, signings, injuries, rumours clearly labelled, banter, debates, predictions and what to watch tonight. Fact-checked, 20 minutes plus, every morning on Apple Podcasts and Spotify. Follow and leave a review if you like what you hear.</description>
+    <author>Bradley Topham</author>
+    <itunes:author>Bradley Topham</itunes:author>
+    <itunes:summary>Daily British sports news every morning with Tom, Jack and anchor Ellie: Premier League, Championship, Scottish Premiership, Champions League and Europe, cricket, rugby union and league, F1, darts, boxing, tennis and golf. Yesterday's scores with scorers' real names, signings, injuries, rumours clearly labelled, banter, debates, predictions and what to watch tonight. Fact-checked, 20 minutes plus, every morning on Apple Podcasts and Spotify. Follow and leave a review if you like what you hear.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Bradley Topham</itunes:name>
+      <itunes:email>bradleyhwtopham@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bradleytopham.github.io/sports-across-the-globe-uk-cover-temp.jpg" />
+    <image>
+      <url>https://bradleytopham.github.io/sports-across-the-globe-uk-cover-temp.jpg</url>
+      <title>Sports Across the Globe UK</title>
+      <link>https://muse.ai/podcasts/feed/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Sports" />
+    <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
+    <item>
+      <title>Trailer: Sports Across the Globe UK</title>
+      <description>Tom, Jack and anchor Ellie introduce Sports Across the Globe UK — daily British sports news every morning.</description>
+      <itunes:summary>Tom, Jack and anchor Ellie introduce Sports Across the Globe UK — daily British sports news every morning.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 09:15:43 GMT</pubDate>
+      <guid isPermaLink="false">764681c6-27bd-4ee3-90cb-fbf00926822f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-1f7a408c-9adc-46d6-b6ea-79eeedd8a114.mp3" length="2059748" type="audio/mpeg" />
+      <itunes:duration>127</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+    <item>
+      <title>Wednesday 16 December: City Hit Five, Clayton Out at the Darts</title>
+      <description>Tom, Jack and Ellie with Wednesday 16 December's UK sports news: Man City 5-0 Bradford in the Carabao Cup, Jonny Clayton out at the World Darts, Joshua-Fury viewing figures, F1 and rugby news, plus tonight's Palace v Sunderland and Liverpool v Bournemouth.</description>
+      <itunes:summary>Tom, Jack and Ellie with Wednesday 16 December's UK sports news: Man City 5-0 Bradford in the Carabao Cup, Jonny Clayton out at the World Darts, Joshua-Fury viewing figures, F1 and rugby news, plus tonight's Palace v Sunderland and Liverpool v Bournemouth.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 09:15:43 GMT</pubDate>
+      <guid isPermaLink="false">fb1b0d39-0827-4a84-a692-09fbb75aa42b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-260fd91d-ef01-4f63-936c-33fd3f453e69.mp3" length="15773540" type="audio/mpeg" />
+      <itunes:duration>1575</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
