@@ -44,5 +44,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Thursday 17 December: Doncic Drops Forty-Two, Gordon Traded</title>
+      <description>Hank, Cole and Brooke with Thursday 17 December's US sports news: Luka Doncic's 42 points and record 31-point quarter for the Los Angeles Lakers, the Denver Nuggets trading Aaron Gordon to the Los Angeles Clippers, all 13 NBA scores, all 4 NHL scores, Thursday Night Football preview as the San Francisco 49ers visit the Los Angeles Chargers, college football, the MLB lockout, plus what to watch tonight.</description>
+      <itunes:summary>Hank, Cole and Brooke with Thursday 17 December's US sports news: Luka Doncic's 42 points and record 31-point quarter for the Los Angeles Lakers, the Denver Nuggets trading Aaron Gordon to the Los Angeles Clippers, all 13 NBA scores, all 4 NHL scores, Thursday Night Football preview as the San Francisco 49ers visit the Los Angeles Chargers, college football, the MLB lockout, plus what to watch tonight.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 10:35:26 GMT</pubDate>
+      <guid isPermaLink="false">2a02103d-afe3-45a4-944e-7ecbfa2b1ed5</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-341bab12-fb04-4d56-b169-99b0957e2f01.mp3" length="14430116" type="audio/mpeg" />
+      <itunes:duration>1801</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
