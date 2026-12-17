@@ -55,5 +55,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Alcor: The Company That Freezes Bodies, USA</title>
+      <description>Ellis and Nora go inside Alcor in Scottsdale, Arizona, where more than two hundred and fifty people are stored in liquid nitrogen after legal death in the hope future medicine can revive them: how standby, perfusion and vitrification work, what whole-body and head-only preservation cost, the Dora Kent coroner case, and why mainstream science remains deeply sceptical that anyone will ever wake up.</description>
+      <itunes:summary>Ellis and Nora go inside Alcor in Scottsdale, Arizona, where more than two hundred and fifty people are stored in liquid nitrogen after legal death in the hope future medicine can revive them: how standby, perfusion and vitrification work, what whole-body and head-only preservation cost, the Dora Kent coroner case, and why mainstream science remains deeply sceptical that anyone will ever wake up.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 08:10:00 GMT</pubDate>
+      <guid isPermaLink="false">b57eca9b-eb75-4884-8657-cdbf91580365</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-a29e0b10-8306-4fa4-9779-74feaeedc8bb.mp3" length="15553940" type="audio/mpeg" />
+      <itunes:duration>1553</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
