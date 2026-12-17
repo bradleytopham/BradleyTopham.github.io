@@ -66,5 +66,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Murder of Birna Brjánsdóttir, Iceland</title>
+      <description>Reggie and Mara tell the true story of Birna Brjánsdóttir, twenty, who disappeared in Reykjavík in the early hours of 14 January 2017 after a night out: the red car on CCTV, the largest search in Iceland's history, the Greenlandic trawler Polar Nanoq, the evidence that convicted Thomas Møller Olsen, and how her murder changed a country that had felt safe.</description>
+      <itunes:summary>Reggie and Mara tell the true story of Birna Brjánsdóttir, twenty, who disappeared in Reykjavík in the early hours of 14 January 2017 after a night out: the red car on CCTV, the largest search in Iceland's history, the Greenlandic trawler Polar Nanoq, the evidence that convicted Thomas Møller Olsen, and how her murder changed a country that had felt safe.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 08:00:09 GMT</pubDate>
+      <guid isPermaLink="false">f8995c98-c5a1-4b5d-9239-821756f53ac8</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-ed147077-6ec6-48b6-8ea8-c7614ee51bc8.mp3" length="15619460" type="audio/mpeg" />
+      <itunes:duration>1559</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
