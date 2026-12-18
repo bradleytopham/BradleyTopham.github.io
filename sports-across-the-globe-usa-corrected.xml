@@ -55,5 +55,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Friday 18 December: 49ers Roll, Hawks Stun Nuggets</title>
+      <description>Hank, Cole and Brooke with Friday 18 December's US sports news: the San Francisco 49ers beat the Los Angeles Chargers 31-21 to reach 13-1 but lose Mike Evans to a left Achilles injury, the Atlanta Hawks rally from 19 down to beat the Denver Nuggets, Cooper Flagg's first career triple-double for the Dallas Mavericks, all 8 NHL scores including the Utah Mammoth shutting out the Carolina Hurricanes, tonight's MLS Cup final between the Vancouver Whitecaps and New England Revolution, the College Football Playoff begins, plus 12 NBA games and what to watch tonight.</description>
+      <itunes:summary>Hank, Cole and Brooke with Friday 18 December's US sports news: the San Francisco 49ers beat the Los Angeles Chargers 31-21 to reach 13-1 but lose Mike Evans to a left Achilles injury, the Atlanta Hawks rally from 19 down to beat the Denver Nuggets, Cooper Flagg's first career triple-double for the Dallas Mavericks, all 8 NHL scores including the Utah Mammoth shutting out the Carolina Hurricanes, tonight's MLS Cup final between the Vancouver Whitecaps and New England Revolution, the College Football Playoff begins, plus 12 NBA games and what to watch tonight.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 10:36:29 GMT</pubDate>
+      <guid isPermaLink="false">1adc7771-9e4a-4ab9-9a52-f3e0b5dd5cc3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-3df56aeb-3986-4a82-988c-08a58e0aed25.mp3" length="15708260" type="audio/mpeg" />
+      <itunes:duration>1960</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
