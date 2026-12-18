@@ -55,5 +55,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Choosing Where to Live in the USA: Which State, Which City?</title>
+      <description>James and Alex help beginners choose where to live in America: Texas vs Florida vs the Carolinas and beyond, no-income-tax traps, property tax and insurance, house prices and rent, schools by address, climate, customers for your business, and why renting first saves expensive mistakes.</description>
+      <itunes:summary>James and Alex help beginners choose where to live in America: Texas vs Florida vs the Carolinas and beyond, no-income-tax traps, property tax and insurance, house prices and rent, schools by address, climate, customers for your business, and why renting first saves expensive mistakes.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 08:00:16 GMT</pubDate>
+      <guid isPermaLink="false">4fd27c0f-f538-4071-9015-cbb94e3d70cc</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a2d14db4-850b-4a6c-a17b-528ef45c0d37/ep-e23c4af8-3be7-48ae-88a5-d920649b2065.mp3" length="16197668" type="audio/mpeg" />
+      <itunes:duration>1155</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
