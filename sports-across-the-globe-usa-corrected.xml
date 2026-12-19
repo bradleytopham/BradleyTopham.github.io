@@ -66,5 +66,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Saturday 19 December: Doncic Drops Forty-Two Again, Playoff Saturday</title>
+      <description>Hank, Cole and anchor Brooke with Friday's full NBA and NHL scoreboards, Luka Doncic's forty-two, Jalen Suggs' career-high forty-five, the Brigham Young Cougars knocking out the defending champions, today's College Football Playoff tripleheader, the Chicago Bears at the Buffalo Bills, college basketball, baseball lockout news and what to watch tonight. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Friday's full NBA and NHL scoreboards, Luka Doncic's forty-two, Jalen Suggs' career-high forty-five, the Brigham Young Cougars knocking out the defending champions, today's College Football Playoff tripleheader, the Chicago Bears at the Buffalo Bills, college basketball, baseball lockout news and what to watch tonight. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 10:35:06 GMT</pubDate>
+      <guid isPermaLink="false">e04adaac-bec9-49e1-b5f4-aa1b833ca67c</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-4d805e3d-f80a-4554-acfa-76a212829b5b.mp3" length="13742180" type="audio/mpeg" />
+      <itunes:duration>1715</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
