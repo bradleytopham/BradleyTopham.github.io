@@ -66,5 +66,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Saturday 19 December: England in Control, Bath Rugby Run Riot</title>
+      <description>Tom, Jack and Ellie with Saturday 19 December's UK sports news: West Bromwich Albion 2-0 Sheffield United to go level at the top of the Championship, England lead South Africa by 310 runs in Johannesburg, Henry Coates knocks Peter Wright out of the World Darts Championship, Finn Russell scores 32 points as Bath Rugby beat Newcastle Red Bulls 77-17, plus today's Premier League including Liverpool v Tottenham Hotspur, the Scottish Premiership, rugby, Anthony Cacace v Nick Ball in Belfast, and what to watch tonight.</description>
+      <itunes:summary>Tom, Jack and Ellie with Saturday 19 December's UK sports news: West Bromwich Albion 2-0 Sheffield United to go level at the top of the Championship, England lead South Africa by 310 runs in Johannesburg, Henry Coates knocks Peter Wright out of the World Darts Championship, Finn Russell scores 32 points as Bath Rugby beat Newcastle Red Bulls 77-17, plus today's Premier League including Liverpool v Tottenham Hotspur, the Scottish Premiership, rugby, Anthony Cacace v Nick Ball in Belfast, and what to watch tonight.</itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 04:40:00 GMT</pubDate>
+      <guid isPermaLink="false">db18b5c9-dbe0-43ec-8369-dd4eae9de2ce</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-4535fac4-bca9-4f81-b074-c80908e83a59.mp3" length="14213540" type="audio/mpeg" />
+      <itunes:duration>1774</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
