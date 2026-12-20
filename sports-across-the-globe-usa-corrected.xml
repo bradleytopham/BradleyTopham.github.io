@@ -77,5 +77,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Sunday 20 December: Miami Survive Double Overtime, Bills Clinch AFC East</title>
+      <description>Hank, Cole and anchor Brooke with Saturday's full US scoreboards: the Miami Hurricanes beat the Texas Tech Red Raiders in double overtime, the Iowa Hawkeyes upset the Tennessee Volunteers, the Texas Longhorns rout the Boise State Broncos, Josh Allen leads the Buffalo Bills past the Chicago Bears to clinch the AFC East, Cooper Flagg scores forty-eight for the Dallas Mavericks, Connor McDavid reaches thirteen hundred points for the Edmonton Oilers, the Vancouver Whitecaps win their first MLS Cup, plus college basketball, baseball lockout news and what to watch on Sunday. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Saturday's full US scoreboards: the Miami Hurricanes beat the Texas Tech Red Raiders in double overtime, the Iowa Hawkeyes upset the Tennessee Volunteers, the Texas Longhorns rout the Boise State Broncos, Josh Allen leads the Buffalo Bills past the Chicago Bears to clinch the AFC East, Cooper Flagg scores forty-eight for the Dallas Mavericks, Connor McDavid reaches thirteen hundred points for the Edmonton Oilers, the Vancouver Whitecaps win their first MLS Cup, plus college basketball, baseball lockout news and what to watch on Sunday. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 10:36:00 GMT</pubDate>
+      <guid isPermaLink="false">7e63d45c-f2da-4dfd-9d14-c58948dbb63d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-7de8bfff-dcc3-4565-ad05-9ff663e10d18.mp3" length="13977956" type="audio/mpeg" />
+      <itunes:duration>1744</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
