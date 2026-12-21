@@ -88,5 +88,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Monday 21 December: Manchester United Bottom at Christmas, England Win in Johannesburg</title>
+      <description>Tom, Jack and Ellie with Monday 21 December's UK sports news: Arsenal beat Manchester United 3-2 to go six points clear at the top while Manchester United will be bottom at Christmas for the first time since 1936, Brighton &amp; Hove Albion beat Ipswich Town 4-0 and Gary O'Neil is sacked, Rangers Football Club beat Heart of Midlothian 4-1 and Celtic win 3-0 at Aberdeen Football Club, England beat South Africa by 218 runs in Johannesburg, Beau Greaves produces a famous comeback and Luke Littler cruises through at the World Darts Championship, plus Bristol Bears, Devin Haney, the Duvals' golf win, labelled transfer rumours, and tonight Chelsea v Aston Villa and Luke Humphries at Alexandra Palace.</description>
+      <itunes:summary>Tom, Jack and Ellie with Monday 21 December's UK sports news: Arsenal beat Manchester United 3-2 to go six points clear at the top while Manchester United will be bottom at Christmas for the first time since 1936, Brighton &amp; Hove Albion beat Ipswich Town 4-0 and Gary O'Neil is sacked, Rangers Football Club beat Heart of Midlothian 4-1 and Celtic win 3-0 at Aberdeen Football Club, England beat South Africa by 218 runs in Johannesburg, Beau Greaves produces a famous comeback and Luke Littler cruises through at the World Darts Championship, plus Bristol Bears, Devin Haney, the Duvals' golf win, labelled transfer rumours, and tonight Chelsea v Aston Villa and Luke Humphries at Alexandra Palace.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 04:40:00 GMT</pubDate>
+      <guid isPermaLink="false">65e1bdec-a272-4dbe-8505-84f3f58dd21e</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-6eb2765a-1297-4459-8ab7-3bcb9ff98453.mp3" length="16417124" type="audio/mpeg" />
+      <itunes:duration>2049</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
