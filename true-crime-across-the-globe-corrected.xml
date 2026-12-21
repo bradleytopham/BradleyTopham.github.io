@@ -77,5 +77,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Hashimoto Murders and Iwao Hakamada, Japan</title>
+      <description>Reggie and Mara tell the true story of the Hashimoto family murders in Shimizu, Japan, in 1966, and of Iwao Hakamada, the former boxer who spent forty-six years on death row before a court found the evidence against him had been fabricated: the forced confession, the five garments in the miso tank, his sister Hideko and her decades-long campaign, the judge who believed him innocent, and the acquittal that still leaves the real killer unknown.</description>
+      <itunes:summary>Reggie and Mara tell the true story of the Hashimoto family murders in Shimizu, Japan, in 1966, and of Iwao Hakamada, the former boxer who spent forty-six years on death row before a court found the evidence against him had been fabricated: the forced confession, the five garments in the miso tank, his sister Hideko and her decades-long campaign, the judge who believed him innocent, and the acquittal that still leaves the real killer unknown.</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 08:00:15 GMT</pubDate>
+      <guid isPermaLink="false">287a4054-c9e4-4fd5-9270-d9196cad210b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-74460234-c032-464b-82ac-9e5f8024e7b3.mp3" length="13720676" type="audio/mpeg" />
+      <itunes:duration>1712</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
