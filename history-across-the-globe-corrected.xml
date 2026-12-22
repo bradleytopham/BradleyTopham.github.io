@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>History Across the Globe</title>
+    <link>https://muse.ai/podcasts/feed/1091771280688035/a51dd3df-31c5-4f06-8a30-de7ed87f1f5c</link>
+    <language>en-GB</language>
+    <description>Lesser-known true stories from history around the world, told like a story by Arthur and Harriet — real names, real facts, fact-checked. New episodes every Wednesday and Sunday.</description>
+    <author>Bradley Topham</author>
+    <itunes:author>Bradley Topham</itunes:author>
+    <itunes:summary>Lesser-known true stories from history around the world, told like a story by Arthur and Harriet — real names, real facts, fact-checked. New episodes every Wednesday and Sunday.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Bradley Topham</itunes:name>
+      <itunes:email>bradleyhwtopham@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://bradleytopham.github.io/history-across-the-globe-cover.jpg" />
+    <image>
+      <url>https://bradleytopham.github.io/history-across-the-globe-cover.jpg</url>
+      <title>History Across the Globe</title>
+      <link>https://muse.ai/podcasts/feed/1091771280688035/a51dd3df-31c5-4f06-8a30-de7ed87f1f5c</link>
+    </image>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="History" />
+    <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
+    <item>
+      <title>Trailer: History Across the Globe</title>
+      <description>Arthur and Harriet introduce History Across the Globe, lesser-known true stories from history every Wednesday and Sunday, starting with the day Boston drowned in molasses in 1919. Coming next: the Dancing Plague of Strasbourg, 1518.</description>
+      <itunes:summary>Arthur and Harriet introduce History Across the Globe — lesser-known true stories from history around the world, told like a story, real names and facts, fact-checked. New episodes every Wednesday and Sunday.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 21:37:00 GMT</pubDate>
+      <guid isPermaLink="false">453b55d3-3dba-4290-b113-572a70c9d98d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a51dd3df-31c5-4f06-8a30-de7ed87f1f5c/ep-45e9633d-c040-4f5a-bc1a-d0a12ce13c92.mp3" length="1799012" type="audio/mpeg" />
+      <itunes:duration>111</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Day Boston Drowned in Molasses, USA</title>
+      <description>Arthur and Harriet tell the lesser-known true story of the Great Molasses Flood: on 15 January 1919 a huge storage tank burst in Boston's North End, sending more than two million gallons of molasses through the streets. Twenty-one people were killed. Why was the tank built so badly, why did the company blame a bomb, and what changed afterwards? Real names, real facts, fact-checked.</description>
+      <itunes:summary>Boston, 15 January 1919: a tank burst and a wave of molasses tore through the North End.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 20:49:00 GMT</pubDate>
+      <guid isPermaLink="false">04317a80-0213-4e43-b73a-585f6bc4a0e7</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a51dd3df-31c5-4f06-8a30-de7ed87f1f5c/ep-8f07022c-f911-400b-bcf0-e08a364cd7fe.mp3" length="16672820" type="audio/mpeg" />
+      <itunes:duration>1665</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
