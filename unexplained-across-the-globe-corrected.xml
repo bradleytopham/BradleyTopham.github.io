@@ -77,5 +77,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Green Children of Woolpit, England</title>
+      <description>Ellis and Nora tell the true story of the Green Children of Woolpit: in twelfth-century Suffolk, harvesters found a brother and sister with green skin, unfamiliar clothes and a language nobody recognised. Taken in by Sir Richard de Calne, they would eat only raw broad beans, lost their colour as their diet improved, and the surviving girl later said they came from a land of permanent twilight called Saint Martin's Land. Two near-contemporary chronicles record it. Were they lost Flemish children suffering from green sickness, visitors from a fairy otherworld, or something nobody has ever explained?</description>
+      <itunes:summary>Ellis and Nora tell the true story of the Green Children of Woolpit: in twelfth-century Suffolk, harvesters found a brother and sister with green skin, unfamiliar clothes and a language nobody recognised. Taken in by Sir Richard de Calne, they would eat only raw broad beans, lost their colour as their diet improved, and the surviving girl later said they came from a land of permanent twilight called Saint Martin's Land. Two near-contemporary chronicles record it. Were they lost Flemish children suffering from green sickness, visitors from a fairy otherworld, or something nobody has ever explained?</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 08:00:16 GMT</pubDate>
+      <guid isPermaLink="false">bd1b2a28-54f3-48cf-b58c-0770b45be14f</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-16462e2b-dfe7-4b1a-8daa-b324ee67ac37.mp3" length="15697460" type="audio/mpeg" />
+      <itunes:duration>1567</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
