@@ -99,5 +99,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Tuesday 22 December: DeVito Stuns Mahomes, Doncic Drops Thirty-Nine</title>
+      <description>Hank, Cole and anchor Brooke with Tuesday 22 December&#x27;s US sports news: Tommy DeVito throws the game-winning touchdown with eight seconds left as the New England Patriots stun Patrick Mahomes and the Kansas City Chiefs twenty-three to twenty, Luka Doncic scores thirty-nine as the Los Angeles Lakers beat the Indiana Pacers by one, Klay Thompson reaches three thousand career three pointers, Mitch Marner leads the Vegas Golden Knights past the Carolina Hurricanes in a Stanley Cup Final rematch, full NBA and NHL scoreboards, college football bowls, college basketball, the baseball lockout, and tonight Cooper Flagg and the Dallas Mavericks visit Stephen Curry and the Golden State Warriors. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Tuesday 22 December&#x27;s US sports news: Tommy DeVito throws the game-winning touchdown with eight seconds left as the New England Patriots stun Patrick Mahomes and the Kansas City Chiefs twenty-three to twenty, Luka Doncic scores thirty-nine as the Los Angeles Lakers beat the Indiana Pacers by one, Klay Thompson reaches three thousand career three pointers, Mitch Marner leads the Vegas Golden Knights past the Carolina Hurricanes in a Stanley Cup Final rematch, full NBA and NHL scoreboards, college football bowls, college basketball, the baseball lockout, and tonight Cooper Flagg and the Dallas Mavericks visit Stephen Curry and the Golden State Warriors. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 10:37:13 +0000</pubDate>
+      <guid isPermaLink="false">783f7dea-d308-457f-9d38-5c5da7629ae6</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-30a71f33-ad13-4ad9-b54b-bc9fbea2569d.mp3" length="14394020" type="audio/mpeg" />
+      <itunes:duration>1796</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
