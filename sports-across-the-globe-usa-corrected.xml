@@ -110,5 +110,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Wednesday 23 December: Flagg Shines, Kings Score Nine</title>
+      <description>Hank, Cole and anchor Brooke with Wednesday 23 December's US sports news: Cooper Flagg scores twenty-nine as the Dallas Mavericks beat the Golden State Warriors, the Detroit Pistons hit twenty three pointers to beat the Oklahoma City Thunder, Immanuel Quickley scores forty in defeat for the Toronto Raptors, Adrian Kempe's five point night leads the Los Angeles Kings to nine goals, Mark Scheifele wins a shootout in his one thousandth game, full NBA and NHL scoreboards, three college football bowl games, college basketball, the baseball lockout, Christmas NFL preview, and tonight fifteen NBA games headlined by the Denver Nuggets at the Los Angeles Lakers. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Wednesday 23 December's US sports news: Cooper Flagg scores twenty-nine as the Dallas Mavericks beat the Golden State Warriors, the Detroit Pistons hit twenty three pointers to beat the Oklahoma City Thunder, Immanuel Quickley scores forty in defeat for the Toronto Raptors, Adrian Kempe's five point night leads the Los Angeles Kings to nine goals, Mark Scheifele wins a shootout in his one thousandth game, full NBA and NHL scoreboards, three college football bowl games, college basketball, the baseball lockout, Christmas NFL preview, and tonight fifteen NBA games headlined by the Denver Nuggets at the Los Angeles Lakers. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 10:34:14 +0000</pubDate>
+      <guid isPermaLink="false">e12338f6-dcf2-4089-a60c-fab4a1c2323d</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-9f97ba54-b445-4d06-9c04-f5a8b0f8f4a5.mp3" length="14414564" type="audio/mpeg" />
+      <itunes:duration>1799</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
