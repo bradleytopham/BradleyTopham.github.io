@@ -88,5 +88,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Babes in the Woods: Derek and David D'Alton, Canada</title>
+      <description>Reggie and Mara tell the true story of Derek and David D'Alton, brothers aged seven and six from Vancouver, Canada, murdered around 1947 and found in Stanley Park in 1953 under a woman's coat, beside a hatchet, aviation caps and a lunchbox. Unidentified for nearly seventy years and known only as the Babes in the Woods, they were finally named in 2022 through forensic genetic genealogy and a great-niece who went looking for them — but their killer has never been charged.</description>
+      <itunes:summary>Reggie and Mara tell the true story of Derek and David D'Alton, brothers aged seven and six from Vancouver, Canada, murdered around 1947 and found in Stanley Park in 1953 under a woman's coat, beside a hatchet, aviation caps and a lunchbox. Unidentified for nearly seventy years and known only as the Babes in the Woods, they were finally named in 2022 through forensic genetic genealogy and a great-niece who went looking for them — but their killer has never been charged.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 08:00:18 +0000</pubDate>
+      <guid isPermaLink="false">6ccc340f-15c2-4df5-ad21-8bfe18fa02f2</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-6ace156c-5974-4377-9ae9-1d73800ff3c2.mp3" length="15850820" type="audio/mpeg" />
+      <itunes:duration>1583</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
