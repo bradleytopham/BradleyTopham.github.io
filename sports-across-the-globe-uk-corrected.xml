@@ -121,5 +121,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Thursday 24 December: Van Gerwen Survives Barry, Boxing Day Is Loaded</title>
+      <description>Tom, Jack and Ellie with Thursday 24 December's UK sports news: Michael van Gerwen survives Keane Barry's four ton-plus checkouts at the World Darts Championship as four more seeds fall, Arsenal top at Christmas with Bukayo Saka's return not rushed, Ipswich Town close in on Anthony Barry, the full Boxing Day Premier League, Championship and Scottish Premiership preview with predictions, England's Boxing Day Test at Centurion, Gallagher Prem rugby, Formula One, Jack Draper's comeback, the King George VI Chase declarations, plus tonight Chantelle Cameron defends her world titles against Mikaela Mayer in Dubai. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Tom, Jack and Ellie with Thursday 24 December's UK sports news: Michael van Gerwen survives Keane Barry's four ton-plus checkouts at the World Darts Championship as four more seeds fall, Arsenal top at Christmas with Bukayo Saka's return not rushed, Ipswich Town close in on Anthony Barry, the full Boxing Day Premier League, Championship and Scottish Premiership preview with predictions, England's Boxing Day Test at Centurion, Gallagher Prem rugby, Formula One, Jack Draper's comeback, the King George VI Chase declarations, plus tonight Chantelle Cameron defends her world titles against Mikaela Mayer in Dubai. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 04:40:00 GMT</pubDate>
+      <guid isPermaLink="false">5c9ae8cb-8753-4e05-bdb9-980d4b183743</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-b6a76f05-c49f-4fa5-a65e-8fc63bc68413.mp3" length="17686155" type="audio/mpeg" />
+      <itunes:duration>2210</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
