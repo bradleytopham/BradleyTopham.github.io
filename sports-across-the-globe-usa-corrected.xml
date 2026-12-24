@@ -121,5 +121,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Thursday 24 December: Curry Hits 27,000, Doncic Hurt</title>
+      <description>Hank, Cole and anchor Brooke with Thursday 24 December's US sports news: Stephen Curry becomes the fifteenth player to reach twenty-seven thousand career points as the Los Angeles Clippers stun the Golden State Warriors, Jamal Murray scores thirty-nine as the Denver Nuggets rout the Los Angeles Lakers and Luka Doncic leaves with a quad injury, Cooper Flagg scores thirty-nine with fifteen assists, the Boston Celtics win their tenth straight, the full fifteen-game NBA scoreboard, Christmas Eve NFL as the Houston Texans visit the Philadelphia Eagles without Saquon Barkley, Christmas Day NBA and NFL previews with predictions, four college bowl results and two Christmas Eve bowls, Sarah Strong scores forty-one for the UConn Huskies, the baseball lockout letter to Congress, Tiger Woods and Sophia Wilson. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Thursday 24 December's US sports news: Stephen Curry becomes the fifteenth player to reach twenty-seven thousand career points as the Los Angeles Clippers stun the Golden State Warriors, Jamal Murray scores thirty-nine as the Denver Nuggets rout the Los Angeles Lakers and Luka Doncic leaves with a quad injury, Cooper Flagg scores thirty-nine with fifteen assists, the Boston Celtics win their tenth straight, the full fifteen-game NBA scoreboard, Christmas Eve NFL as the Houston Texans visit the Philadelphia Eagles without Saquon Barkley, Christmas Day NBA and NFL previews with predictions, four college bowl results and two Christmas Eve bowls, Sarah Strong scores forty-one for the UConn Huskies, the baseball lockout letter to Congress, Tiger Woods and Sophia Wilson. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 10:34:49 +0000</pubDate>
+      <guid isPermaLink="false">de7acfb5-b34d-4186-bd19-77859f8457b7</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-96d4fe43-0d81-49b3-84c6-10e895f889d2.mp3" length="14954660" type="audio/mpeg" />
+      <itunes:duration>1866</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
