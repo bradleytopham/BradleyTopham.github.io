@@ -99,5 +99,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Crewe Murders: Harvey and Jeanette Crewe, New Zealand</title>
+      <description>Reggie and Mara tell the true story of Harvey and Jeanette Crewe, a young farming couple murdered at Pukekawa, New Zealand, in June 1970, whose baby daughter Rochelle was found alive in her cot five days later. Neighbour Arthur Allan Thomas was convicted twice, then pardoned after nine years when a Royal Commission found the key cartridge-case evidence had been planted by police. More than fifty years on, the murders remain unsolved.</description>
+      <itunes:summary>Reggie and Mara tell the true story of Harvey and Jeanette Crewe, a young farming couple murdered at Pukekawa, New Zealand, in June 1970, whose baby daughter Rochelle was found alive in her cot five days later. Neighbour Arthur Allan Thomas was convicted twice, then pardoned after nine years when a Royal Commission found the key cartridge-case evidence had been planted by police. More than fifty years on, the murders remain unsolved.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 07:59:46 +0000</pubDate>
+      <guid isPermaLink="false">146879f7-18bb-47b6-a02e-b5a2e94e555b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-2ad1d571-8d12-43ca-b44c-8a81c0a6096c.mp3" length="15327620" type="audio/mpeg" />
+      <itunes:duration>1530</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
