@@ -165,5 +165,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Monday 28 December: Chiefs Stymie the 49ers, Jets Blank the Patriots</title>
+      <description>Hank, Cole and anchor Brooke with Monday 28 December&#x27;s US sports news: the Kansas City Chiefs hold the San Francisco 49ers without a touchdown in a twenty to nine win, the New York Jets shut out the New England Patriots thirty-four to nothing, Austin Reaves scores forty points while ill as the Los Angeles Lakers beat the Memphis Grizzlies, Stephen Curry hyperextends his right knee in the Golden State Warriors&#x27; one-point win, all nine NFL, twelve NBA and seven NHL scores, the World Juniors, plus Monday Night Football with the New York Giants at the Detroit Lions, two bowl games and the United States against Slovakia. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Monday 28 December&#x27;s US sports news: the Kansas City Chiefs hold the San Francisco 49ers without a touchdown in a twenty to nine win, the New York Jets shut out the New England Patriots thirty-four to nothing, Austin Reaves scores forty points while ill as the Los Angeles Lakers beat the Memphis Grizzlies, Stephen Curry hyperextends his right knee in the Golden State Warriors&#x27; one-point win, all nine NFL, twelve NBA and seven NHL scores, the World Juniors, plus Monday Night Football with the New York Giants at the Detroit Lions, two bowl games and the United States against Slovakia. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 10:36:12 +0000</pubDate>
+      <guid isPermaLink="false">6b5f56e7-2b50-44be-8dfe-54db656a8a69</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-38cae559-79d8-4740-9d6e-a063dda9e486.mp3" length="15819044" type="audio/mpeg" />
+      <itunes:duration>1974</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
