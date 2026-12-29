@@ -165,5 +165,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Tuesday 29 December: Gurney Stuns Van Veen, Bedingham Buries England, Saints Win Big Game Thriller</title>
+      <description>Tom, Jack and Ellie with Tuesday 29 December's UK sports news: Daryl Gurney comes from three sets to one down to stun second seed Gian van Veen at the World Darts Championship, David Bedingham scores one hundred and eighty two as South Africa lead England by three hundred and eighty five runs at Centurion, Northampton Saints beat Harlequins forty points to thirty five in an eleven-try Big Game thriller at Twickenham, Fishery Lane wins the Welsh Grand National at thirty-three to one, plus Tuesday night's Premier League and Championship football, Beau Greaves against Rob Cross and Luke Littler against Cor Dekker at Alexandra Palace. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Tom, Jack and Ellie with Tuesday 29 December's UK sports news: Daryl Gurney comes from three sets to one down to stun second seed Gian van Veen at the World Darts Championship, David Bedingham scores one hundred and eighty two as South Africa lead England by three hundred and eighty five runs at Centurion, Northampton Saints beat Harlequins forty points to thirty five in an eleven-try Big Game thriller at Twickenham, Fishery Lane wins the Welsh Grand National at thirty-three to one, plus Tuesday night's Premier League and Championship football, Beau Greaves against Rob Cross and Luke Littler against Cor Dekker at Alexandra Palace. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 04:38:00 GMT</pubDate>
+      <guid isPermaLink="false">74f9a1be-2e66-428f-89c2-fcaa261bb751</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-db52ad97-76ab-42c3-826f-d6860a2a94cb.mp3" length="19379595" type="audio/mpeg" />
+      <itunes:duration>2422</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
