@@ -99,5 +99,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Pilot Who Vanished Over Bass Strait, Australia</title>
+      <description>Ellis and Nora tell the true story of Frederick Valentich: on 21 October 1978 the twenty-year-old Australian pilot flew a Cessna 182 from Moorabbin towards King Island, radioed Melbourne that a strange craft with four bright lights and a green light was hovering above him, reported his engine coughing, and vanished over Bass Strait. A major search found no trace, investigators could not determine why he disappeared, and a possible engine cowl flap washed up five years later. Was it spatial disorientation at dusk, an engine failure over a dark sea, or something nobody has ever explained?</description>
+      <itunes:summary>Ellis and Nora tell the true story of Frederick Valentich: on 21 October 1978 the twenty-year-old Australian pilot flew a Cessna 182 from Moorabbin towards King Island, radioed Melbourne that a strange craft with four bright lights and a green light was hovering above him, reported his engine coughing, and vanished over Bass Strait. A major search found no trace, investigators could not determine why he disappeared, and a possible engine cowl flap washed up five years later. Was it spatial disorientation at dusk, an engine failure over a dark sea, or something nobody has ever explained?</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">f3112818-2a98-4051-9606-e10390f7e55b</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/c4bd6fec-9c95-498c-b746-eb437372cd6b/ep-7d4f48b4-4628-4340-aa1e-d699623f7f17.mp3" length="14190500" type="audio/mpeg" />
+      <itunes:duration>1771</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
