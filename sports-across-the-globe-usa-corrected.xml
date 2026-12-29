@@ -176,5 +176,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Tuesday 29 December: Lions Hold On, Ovechkin Hits 1,700, Celtics Win Twelfth Straight</title>
+      <description>Hank, Cole and anchor Brooke with Tuesday 29 December&#x27;s US sports news: the Detroit Lions hold off the New York Giants seventeen to ten to set up a winner-takes-all NFC North game at the Chicago Bears, Alex Ovechkin reaches one thousand seven hundred career points as the Washington Capitals beat the Edmonton Oilers, the Boston Celtics win their twelfth straight game, all four NBA and seven NHL scores, the Army Black Knights and Arizona Wildcats win bowl games, the United States survive Slovakia at the World Juniors, plus three Tuesday bowl games, nine NBA games, eleven NHL games and Finland against the United States. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Tuesday 29 December&#x27;s US sports news: the Detroit Lions hold off the New York Giants seventeen to ten to set up a winner-takes-all NFC North game at the Chicago Bears, Alex Ovechkin reaches one thousand seven hundred career points as the Washington Capitals beat the Edmonton Oilers, the Boston Celtics win their twelfth straight game, all four NBA and seven NHL scores, the Army Black Knights and Arizona Wildcats win bowl games, the United States survive Slovakia at the World Juniors, plus three Tuesday bowl games, nine NBA games, eleven NHL games and Finland against the United States. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 10:34:34 +0000</pubDate>
+      <guid isPermaLink="false">87a5d312-06f7-426a-bdfc-33aade269efd</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-b2cb7885-4725-4b85-9e87-1b92b1aea29a.mp3" length="15523364" type="audio/mpeg" />
+      <itunes:duration>1937</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
