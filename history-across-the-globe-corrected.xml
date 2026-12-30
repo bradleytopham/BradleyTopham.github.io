@@ -23,6 +23,17 @@
     <itunes:category text="History" />
     <managingEditor>bradleyhwtopham@gmail.com (Bradley Topham)</managingEditor>
     <item>
+      <title>The Fair on the Frozen Thames, London</title>
+      <description>Arthur and Harriet tell the lesser-known true story of London's Frost Fairs, when the River Thames froze solid enough for streets of booths, printing presses, roast ox and dancing on the ice. In February 1814 an elephant was led across near Blackfriars Bridge at the last fair. Why could the Thames freeze then, and why can it never happen again? Real names, real facts, fact-checked.</description>
+      <itunes:summary>London, February 1814: the Thames froze solid, a fair was held on the ice, and an elephant was led across the river.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+      <guid isPermaLink="false">1f1903a2-6cb0-44b6-a29a-1c05af12dd08</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/a51dd3df-31c5-4f06-8a30-de7ed87f1f5c/ep-38340cb5-d11e-479e-8f50-78e001d6695c.mp3" length="15991460" type="audio/mpeg" />
+      <itunes:duration>1597</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>The Island That Rose from the Sea, Tonga</title>
       <description>Arthur and Harriet tell the lesser-known true story of the island that rose from the sea near Tonga in 2015: an underwater volcano built new land between Hunga Tonga and Hunga Ha'apai, seabirds nested on the ash within weeks, scientists mapped it from space, and in January 2022 the same volcano destroyed it. Real names, real facts, fact-checked.</description>
       <itunes:summary>Tonga, 2015: an underwater volcano built a brand new island, life moved in, and seven years later the volcano took it back.</itunes:summary>
