@@ -110,5 +110,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>The Kerry Babies: Baby John and Joanne Hayes, Ireland</title>
+      <description>Reggie and Mara tell the true story of Baby John, the newborn found murdered on White Strand, Cahersiveen, in April 1984, and Joanne Hayes of Abbeydorney, wrongly accused of his murder after detailed false confessions, despite blood evidence excluding her. DNA cleared her in 2018, the Irish State apologised, and in 2020 the High Court declared the tribunal findings against her family unfounded. In April 2026 a Garda file on Baby John's death went to prosecutors, with no charges yet announced.</description>
+      <itunes:summary>Reggie and Mara tell the true story of Baby John, the newborn found murdered on White Strand, Cahersiveen, in April 1984, and Joanne Hayes of Abbeydorney, wrongly accused of his murder after detailed false confessions, despite blood evidence excluding her. DNA cleared her in 2018, the Irish State apologised, and in 2020 the High Court declared the tribunal findings against her family unfounded. In April 2026 a Garda file on Baby John's death went to prosecutors, with no charges yet announced.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 08:00:21 +0000</pubDate>
+      <guid isPermaLink="false">af18fe8b-aa3d-4507-8281-0dd1ed8ee4dc</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/94900c7e-aa67-4a70-bc53-5d4415d86a56/ep-8246e687-f192-4928-8758-e52ee673fb94.mp3" length="15720740" type="audio/mpeg" />
+      <itunes:duration>1570</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
