@@ -187,5 +187,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Thursday 31 December: Liverpool Hit Five at Villa, Arsenal Six Clear, Darts Quarter-Finals Set</title>
+      <description>Tom, Jack and Ellie with Thursday 31 December's UK sports news: Liverpool Football Club come from two-nil down to win five-two at Aston Villa Football Club, Arsenal Football Club win two-one at Fulham Football Club to go six points clear, Chelsea Football Club win four-nil at Ipswich Town Football Club, Manchester United Football Club beat Sunderland Association Football Club two-nil for back-to-back league wins, Rangers Football Club and Celtic Football Club both win in Scotland ahead of Sunday's Ibrox derby, Ross Smith finishes with a one hundred and seventy checkout as the World Darts Championship quarter-final line-up is completed, plus New Year's Eve racing and Welsh football and a New Year's Day preview. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Tom, Jack and Ellie with Thursday 31 December's UK sports news: Liverpool Football Club come from two-nil down to win five-two at Aston Villa Football Club, Arsenal Football Club win two-one at Fulham Football Club to go six points clear, Chelsea Football Club win four-nil at Ipswich Town Football Club, Manchester United Football Club beat Sunderland Association Football Club two-nil for back-to-back league wins, Rangers Football Club and Celtic Football Club both win in Scotland ahead of Sunday's Ibrox derby, Ross Smith finishes with a one hundred and seventy checkout as the World Darts Championship quarter-final line-up is completed, plus New Year's Eve racing and Welsh football and a New Year's Day preview. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 04:36:00 GMT</pubDate>
+      <guid isPermaLink="false">dd19753d-efa9-4475-b392-70fc413d9318</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-e9e07875-d494-4ab0-8b22-242e62fe3837.mp3" length="17929035" type="audio/mpeg" />
+      <itunes:duration>2240</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
