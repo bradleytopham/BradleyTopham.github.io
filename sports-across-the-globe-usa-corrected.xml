@@ -198,5 +198,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Thursday 31 December: Utah Roll Into Semifinals, Warriors Edge Rockets, Celtics Win Thirteenth Straight</title>
+      <description>Hank, Cole and anchor Brooke with Thursday 31 December&#x27;s US sports news: the Utah Utes beat the Miami Hurricanes thirty-five to eighteen in the Fiesta Bowl to reach the College Football Playoff semifinals, the Golden State Warriors edge the Houston Rockets by one point without Stephen Curry as Anthony Davis&#x27;s debut nears, the Boston Celtics win their thirteenth straight game, the Auburn Tigers score sixty-one in the Gator Bowl, all six NBA and five NHL scores including Artemi Panarin reaching one thousand points, plus the Winter Classic and nine NBA games tonight and three playoff quarterfinals on New Year&#x27;s Day. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Thursday 31 December&#x27;s US sports news: the Utah Utes beat the Miami Hurricanes thirty-five to eighteen in the Fiesta Bowl to reach the College Football Playoff semifinals, the Golden State Warriors edge the Houston Rockets by one point without Stephen Curry as Anthony Davis&#x27;s debut nears, the Boston Celtics win their thirteenth straight game, the Auburn Tigers score sixty-one in the Gator Bowl, all six NBA and five NHL scores including Artemi Panarin reaching one thousand points, plus the Winter Classic and nine NBA games tonight and three playoff quarterfinals on New Year&#x27;s Day. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 10:35:51 +0000</pubDate>
+      <guid isPermaLink="false">d49ef1b0-a94a-469e-9936-023e4095f5e1</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-afa6c0af-8f46-468d-a827-a40a3ef984be.mp3" length="17942091" type="audio/mpeg" />
+      <itunes:duration>2242</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
