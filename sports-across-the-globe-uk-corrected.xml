@@ -198,5 +198,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Friday 1 January: Darts Quarter-Finals, Leeds United Host Everton, Transfer Window Opens</title>
+      <description>Tom, Jack and Ellie with Friday 1 January's UK sports news: the World Darts Championship quarter-finals at Alexandra Palace with Luke Littler against Rob Cross and Luke Humphries against Andrew Gilding, Leeds United Football Club host Everton Football Club in the first Premier League game of 2027 with Arsenal Football Club six points clear, a full Championship programme led by Middlesbrough Football Club, the January transfer window opens with Djylian N'Guessan joining Liverpool Football Club and Richarlison leaving Tottenham Hotspur Football Club, Gloucester Rugby host Bristol Bears at a sold-out Kingsholm, The New Saints Football Club stay unbeaten in Wales, Glasgow Clan beat Dundee Stars in the ice hockey, Cheltenham racing, plus the build-up to Rangers Football Club against Celtic Football Club and England's Test decider in South Africa. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Tom, Jack and Ellie with Friday 1 January's UK sports news: the World Darts Championship quarter-finals at Alexandra Palace with Luke Littler against Rob Cross and Luke Humphries against Andrew Gilding, Leeds United Football Club host Everton Football Club in the first Premier League game of 2027 with Arsenal Football Club six points clear, a full Championship programme led by Middlesbrough Football Club, the January transfer window opens with Djylian N'Guessan joining Liverpool Football Club and Richarlison leaving Tottenham Hotspur Football Club, Gloucester Rugby host Bristol Bears at a sold-out Kingsholm, The New Saints Football Club stay unbeaten in Wales, Glasgow Clan beat Dundee Stars in the ice hockey, Cheltenham racing, plus the build-up to Rangers Football Club against Celtic Football Club and England's Test decider in South Africa. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 04:36:00 GMT</pubDate>
+      <guid isPermaLink="false">787f827e-1847-420c-b062-a617dc208773</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/e68f6a20-76a5-4c6f-9bf6-b3bbdae999fb/ep-5a20a09b-767c-45e6-8947-c6f784b1bddd.mp3" length="17114955" type="audio/mpeg" />
+      <itunes:duration>2139</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
