@@ -220,5 +220,16 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Saturday 2 January: Notre Dame and Georgia Reach Semifinals, LeBron Makes History at Forty-Two</title>
+      <description>Hank, Cole and anchor Brooke with Saturday 2 January&#x27;s US sports news: the Notre Dame Fighting Irish beat the Iowa Hawkeyes and the Georgia Bulldogs beat the Brigham Young University Cougars to reach the College Football Playoff semifinals, LeBron James becomes the oldest player ever to record a triple-double at forty-two as the Philadelphia Seventy-Sixers beat the Milwaukee Bucks, the Boston Celtics win their fourteenth straight game, all six NBA and five NHL scores, the Rose Bowl between the Texas Longhorns and the Wake Forest Demon Deacons today, plus the Washington Commanders at the Jacksonville Jaguars and the Kansas City Chiefs at the Los Angeles Chargers with playoff places on the line. Follow and leave a review if you like what you hear.</description>
+      <itunes:summary>Hank, Cole and anchor Brooke with Saturday 2 January&#x27;s US sports news: the Notre Dame Fighting Irish beat the Iowa Hawkeyes and the Georgia Bulldogs beat the Brigham Young University Cougars to reach the College Football Playoff semifinals, LeBron James becomes the oldest player ever to record a triple-double at forty-two as the Philadelphia Seventy-Sixers beat the Milwaukee Bucks, the Boston Celtics win their fourteenth straight game, all six NBA and five NHL scores, the Rose Bowl between the Texas Longhorns and the Wake Forest Demon Deacons today, plus the Washington Commanders at the Jacksonville Jaguars and the Kansas City Chiefs at the Los Angeles Chargers with playoff places on the line. Follow and leave a review if you like what you hear.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 10:35:00 +0000</pubDate>
+      <guid isPermaLink="false">5097b430-9121-41d2-a9c2-4b1920283720</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1091771280688035/00617ae3-b15b-440d-b04e-e015cb42e2d2/ep-30524d7b-8362-4c50-b876-a5ee20957f26.mp3" length="17804811" type="audio/mpeg" />
+      <itunes:duration>2225</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
